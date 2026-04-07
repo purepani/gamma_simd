@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{0775416E-2D16-4CAD-92E5-D2A620028418}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Library", "src\Library\Library.fsproj", "{B5E7425F-82D9-4500-AF9F-4CF75B5DF5DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B5E7425F-82D9-4500-AF9F-4CF75B5DF5DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5E7425F-82D9-4500-AF9F-4CF75B5DF5DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5E7425F-82D9-4500-AF9F-4CF75B5DF5DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5E7425F-82D9-4500-AF9F-4CF75B5DF5DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B5E7425F-82D9-4500-AF9F-4CF75B5DF5DB} = {0775416E-2D16-4CAD-92E5-D2A620028418}
+	EndGlobalSection
+EndGlobal
